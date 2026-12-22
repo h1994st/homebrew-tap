@@ -9,9 +9,9 @@ class RllvmQuery < Formula
   head "https://github.com/h1994st/rllvm.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/h1994st/homebrew-tap/releases/download/rllvm-query-0.10.0"
-    sha256 cellar: :any, arm64_sequoia: "47cff1c580363635159950c7e1c15372ca7b249f050ea2a64509819b60710c5c"
-    sha256 cellar: :any, x86_64_linux:  "313d6cd5f9c68aff5a8c07cfa3d65fc6516c49e97294404e536905fc70922b36"
+    root_url "https://github.com/h1994st/homebrew-tap/releases/download/rllvm-query-0.11.0"
+    sha256 cellar: :any, arm64_sequoia: "8b78ef2bff263ae10dd0934e8941d7426269714062ed0d4040351d11e35a2aba"
+    sha256 cellar: :any, x86_64_linux:  "21ba3236337173cf17d4428fb610e11b9869c957e069a18f3b227e33248cf935"
   end
 
   depends_on "rust" => :build
